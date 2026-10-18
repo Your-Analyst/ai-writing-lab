@@ -1,0 +1,15 @@
+# Study data - NEVER publish participant data
+lab.db
+lab.db-wal
+lab.db-shm
+*.db
+*.bak
+exports/
+backups/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
