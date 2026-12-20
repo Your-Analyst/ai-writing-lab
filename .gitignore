@@ -13,3 +13,6 @@ __pycache__/
 .venv/
 venv/
 .env
+
+# Blind marking sheets and AI rescoring (participant writing)
+marking_out/
